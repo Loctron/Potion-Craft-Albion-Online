@@ -1,0 +1,11 @@
+# kotlinx.serialization
+-keepattributes *Annotation*, InnerClasses
+-dontnote kotlinx.serialization.**
+-keepclassmembers class kotlinx.serialization.json.** { *** Companion; }
+-keepclasseswithmembers class kotlinx.serialization.json.** { kotlinx.serialization.KSerializer serializer(...); }
+-keep,includedescriptorclasses class com.example.potioncalc.data.asset.**$$serializer { *; }
+-keepclassmembers class com.example.potioncalc.data.asset.** { *** Companion; }
+-keepclasseswithmembers class com.example.potioncalc.data.asset.** { kotlinx.serialization.KSerializer serializer(...); }
+-keep,includedescriptorclasses class com.example.potioncalc.data.net.**$$serializer { *; }
+-keepclassmembers class com.example.potioncalc.data.net.** { *** Companion; }
+-keepclasseswithmembers class com.example.potioncalc.data.net.** { kotlinx.serialization.KSerializer serializer(...); }

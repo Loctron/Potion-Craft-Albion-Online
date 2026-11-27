@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Potion Craft</string>
+    <string name="app_subtitle">Калькулятор крафта зелий · Albion Online</string>
+
+    <string name="nav_calculator">Калькулятор</string>
+    <string name="nav_ingredients">Ингредиенты</string>
+    <string name="nav_seeds">Семена</string>
+
+    <string name="loading">Загрузка…</string>
+    <string name="empty_search">Ничего не найдено</string>
+    <string name="storage_corrupted">Локальные данные повреждены. Используются цены по умолчанию.</string>
+
+    <!-- Общие -->
+    <string name="search_by_name">Поиск по названию</string>
+    <string name="clear_search">Очистить поиск</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_artifact">Артефактные</string>
+    <string name="filter_regular">Неартефактные</string>
+    <string name="tier_n">T%1$d</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="reset">Сбросить</string>
+    <string name="close">Закрыть</string>
+    <string name="silver_short">сер.</string>
+
+    <!-- Калькулятор -->
+    <string name="potion">Зелье</string>
+    <string name="choose_potion">Выберите зелье</string>
+    <string name="potion_summary">Партия: %1$d шт.</string>
+    <string name="type_artifact">артефактное</string>
+    <string name="type_regular">неартефактное</string>
+    <string name="enchantment">Зачарование</string>
+    <string name="enchant_level">.%1$d</string>
+    <string name="enchant_cd">Зачарование .%1$d</string>
+    <string name="param_rr">Возврат ресурсов</string>
+    <string name="param_tax">Налог и сбор</string>
+    <string name="param_sale">Цена продажи за 1 зелье</string>
+    <string name="hint_rr">От 0 до 99, дробные допустимы</string>
+    <string name="hint_sale">Необязательно</string>
+    <string name="err_percent">Введите число от 0 до 99</string>
+    <string name="err_sale">Цена должна быть больше 0</string>
+    <string name="composition">Состав партии</string>
+    <string name="returnable">возвратный</string>
+    <string name="non_returnable">не возвращается</string>
+    <string name="price_not_set">цена не задана</string>
+    <string name="qty_x">×%1$s</string>
+    <string name="line_price">%1$s за шт.</string>
+    <string name="edit_price_cd">Изменить цену: %1$s</string>
+    <string name="price_changed">цена изменена</string>
+
+    <string name="result">Результат</string>
+    <string name="batch_cost">Себестоимость партии</string>
+    <string name="unit_cost">Себестоимость 1 зелья</string>
+    <string name="profit_unit">Прибыль за штуку</string>
+    <string name="loss_unit">Убыток за штуку</string>
+    <string name="profit_batch">Прибыль за партию</string>
+    <string name="loss_batch">Убыток за партию</string>
+    <string name="margin">Рентабельность</string>
+    <string name="break_even">Безубыточная цена</string>
+    <string name="result_blocked">Исправьте поля, подсвеченные ошибкой, — расчёт появится автоматически.</string>
+    <string name="result_missing_price">У части ингредиентов не задана цена, себестоимость не рассчитана.</string>
+    <string name="money_value">%1$s сер.</string>
+    <string name="percent_value">%1$s %%</string>
+
+    <!-- Выбор зелья -->
+    <string name="filter_tier">Тир</string>
+
+    <!-- Ингредиенты -->
+    <string name="ingredients_title">Цены ингредиентов</string>
+    <string name="only_changed">Только изменённые</string>
+    <string name="default_price">По умолчанию</string>
+    <string name="user_price">Ваша цена</string>
+    <string name="default_price_is">Цена по умолчанию: %1$s сер.</string>
+    <string name="price_label">Цена, серебро</string>
+    <string name="price_error">Число не меньше 0, не более двух знаков после запятой</string>
+    <string name="changed">изменено</string>
+    <string name="artifact_mark">артефакт</string>
+    <string name="reset_price_cd">Сбросить цену: %1$s</string>
+    <string name="reset_all">Сбросить всё</string>
+    <string name="reset_all_title">Сбросить все цены?</string>
+    <string name="reset_all_text">Все ваши цены будут заменены значениями по умолчанию.</string>
+    <string name="confirm_reset">Сбросить</string>
+
+    <!-- Семена -->
+    <string name="seeds_title">Справочник семян</string>
+    <string name="seeds_note">Только для справки: семена не участвуют в расчётах.</string>
+    <string name="sort_tier_asc">Тир: по возрастанию</string>
+    <string name="sort_tier_desc">Тир: по убыванию</string>
+    <string name="seed_price">%1$s сер.</string>
+    <string name="labeled_value">%1$s: %2$s</string>
+
+    <!-- Рынок -->
+    <string name="nav_ranking">Выгода</string>
+    <string name="refresh_cd">Обновить рыночные цены</string>
+    <string name="settings_cd">Настройки рынка</string>
+    <string name="status_line">%1$s · %2$s → %3$s · %4$s</string>
+    <string name="status_never">цены не загружены</string>
+    <string name="status_updated">обновлено %1$s</string>
+    <string name="status_market_off">Рыночные цены выключены — используются ваши цены и цены по умолчанию</string>
+    <string name="market_updated_snack">Рыночные цены обновлены</string>
+    <string name="market_failed">Не удалось загрузить цены. Проверьте интернет — показаны сохранённые данные.</string>
+    <string name="market_rate_limited">Слишком много запросов к API. Попробуйте через минуту.</string>
+    <string name="settings_title">Рынок</string>
+    <string name="settings_source">Источник: Albion Data Project. Цены собирают игроки, данные могут быть неполными или устаревшими.</string>
+    <string name="use_market">Использовать рыночные цены</string>
+    <string name="server_label">Сервер</string>
+    <string name="server_europe">Европа</string>
+    <string name="server_americas">Америка</string>
+    <string name="server_asia">Азия</string>
+    <string name="buy_city_label">Где покупаю ингредиенты</string>
+    <string name="sell_city_label">Где продаю зелья</string>
+    <string name="cities_hint">Можно выбрать несколько городов или «Все города». Берётся лучшая цена среди выбранных: при покупке — самая низкая, при продаже — самая высокая.</string>
+    <string name="city_all">Все города</string>
+    <string name="city_all_short">все города</string>
+    <string name="sell_mode_label">Способ продажи</string>
+    <string name="sell_mode_average">Средняя цена</string>
+    <string name="sell_mode_listing">Ордер</string>
+    <string name="sell_mode_instant">Мгновенно</string>
+    <string name="sell_mode_hint">Средняя цена — реальные сделки за 7 дней (из городов, где продаётся не меньше 5 шт. в день); самый надёжный вариант. Ордер — минимальная цена в продаже сейчас: может быть заметно выше реальной, особенно у редких зелий. Мгновенно — максимальный ордер на покупку. Налог в разных способах отличается — задайте его в калькуляторе.</string>
+    <string name="refresh_now">Обновить сейчас</string>
+    <string name="refreshing">Загрузка…</string>
+    <string name="city_caerleon">Caerleon</string>
+    <string name="city_bridgewatch">Bridgewatch</string>
+    <string name="city_fort_sterling">Fort Sterling</string>
+    <string name="city_lymhurst">Lymhurst</string>
+    <string name="city_martlock">Martlock</string>
+    <string name="city_thetford">Thetford</string>
+    <string name="city_brecilien">Brecilien</string>
+    <string name="age_now">только что</string>
+    <string name="age_min">%1$d мин назад</string>
+    <string name="age_hour">%1$d ч назад</string>
+    <string name="age_day">%1$d дн. назад</string>
+    <string name="price_source_market">рынок · %1$s</string>
+    <string name="price_source_user">ваша цена</string>
+    <string name="price_source_market_city">рынок · %1$s · %2$s</string>
+    <string name="rank_sale_meta">%1$s · %2$s</string>
+    <string name="price_source_default">по умолчанию</string>
+    <string name="sale_hint_market_blank">Пусто — берётся рынок: %1$s сер. · %2$s · %3$s</string>
+    <string name="sale_hint_market">Рынок: %1$s сер. · %2$s · %3$s</string>
+    <string name="result_sale_from_market">Цена продажи взята с рынка</string>
+    <string name="expand_cd">Развернуть результат</string>
+    <string name="collapse_cd">Свернуть результат</string>
+    <string name="market_price_line">Рынок (%1$s): %2$s · %3$s</string>
+
+    <!-- Рейтинг -->
+    <string name="rank_sort_batch">За партию</string>
+    <string name="rank_sort_unit">За штуку</string>
+    <string name="rank_sort_margin">Рентабельность</string>
+    <string name="rank_need_rr">Укажите возврат ресурсов на экране «Калькулятор» — без него рейтинг не рассчитать.</string>
+    <string name="rank_no_market">Нет рыночных цен. Включите рынок в настройках и обновите цены кнопкой в верхней панели.</string>
+    <string name="rank_missing">Нет рыночных данных для зелий: %1$d</string>
+    <string name="rank_costs">себестоимость %1$s\nпродажа %2$s</string>
+    <string name="rank_batch">%1$d шт.</string>
+    <string name="rank_open_cd">Открыть в калькуляторе: %1$s</string>
+    <string name="rank_note">Возврат и налог — из калькулятора. Цена продажи — лучшая среди: %1$s.</string>
+</resources>

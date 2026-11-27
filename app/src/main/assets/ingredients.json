@@ -1,0 +1,296 @@
+[
+ {
+  "item_id": "T2_AGARIC",
+  "name": "Темногриб",
+  "tier": 2,
+  "is_artifact": false,
+  "default_price": 338
+ },
+ {
+  "item_id": "T3_COMFREY",
+  "name": "Ярколист",
+  "tier": 3,
+  "is_artifact": false,
+  "default_price": 437
+ },
+ {
+  "item_id": "T4_BURDOCK",
+  "name": "Зубчатый лопух",
+  "tier": 4,
+  "is_artifact": false,
+  "default_price": 449
+ },
+ {
+  "item_id": "T5_TEASEL",
+  "name": "Драконья ворсянка",
+  "tier": 5,
+  "is_artifact": false,
+  "default_price": 433
+ },
+ {
+  "item_id": "T6_FOXGLOVE",
+  "name": "Туманная наперстянка",
+  "tier": 6,
+  "is_artifact": false,
+  "default_price": 503
+ },
+ {
+  "item_id": "T7_MULLEIN",
+  "name": "Царский огнецвет",
+  "tier": 7,
+  "is_artifact": false,
+  "default_price": 563
+ },
+ {
+  "item_id": "T8_YARROW",
+  "name": "Упырий тысячелистник",
+  "tier": 8,
+  "is_artifact": false,
+  "default_price": 477
+ },
+ {
+  "item_id": "T3_EGG",
+  "name": "Куриные яйца",
+  "tier": 3,
+  "is_artifact": false,
+  "default_price": 98
+ },
+ {
+  "item_id": "T5_EGG",
+  "name": "Гусиные яйца",
+  "tier": 5,
+  "is_artifact": false,
+  "default_price": 329
+ },
+ {
+  "item_id": "T4_MILK",
+  "name": "Козье молоко",
+  "tier": 4,
+  "is_artifact": false,
+  "default_price": 262
+ },
+ {
+  "item_id": "T6_MILK",
+  "name": "Овечье молоко",
+  "tier": 6,
+  "is_artifact": false,
+  "default_price": 346
+ },
+ {
+  "item_id": "T8_MILK",
+  "name": "Коровье молоко",
+  "tier": 8,
+  "is_artifact": false,
+  "default_price": 336
+ },
+ {
+  "item_id": "T4_BUTTER",
+  "name": "Козье масло",
+  "tier": 4,
+  "is_artifact": false,
+  "default_price": 198
+ },
+ {
+  "item_id": "T6_BUTTER",
+  "name": "Овечье масло",
+  "tier": 6,
+  "is_artifact": false,
+  "default_price": 422
+ },
+ {
+  "item_id": "T8_BUTTER",
+  "name": "Коровье масло",
+  "tier": 8,
+  "is_artifact": false,
+  "default_price": 434
+ },
+ {
+  "item_id": "T6_ALCOHOL",
+  "name": "Картофельный самогон",
+  "tier": 6,
+  "is_artifact": false,
+  "default_price": 450
+ },
+ {
+  "item_id": "T7_ALCOHOL",
+  "name": "Кукурузный самогон",
+  "tier": 7,
+  "is_artifact": false,
+  "default_price": 350
+ },
+ {
+  "item_id": "T8_ALCOHOL",
+  "name": "Тыквенный самогон",
+  "tier": 8,
+  "is_artifact": false,
+  "default_price": 330
+ },
+ {
+  "item_id": "T3_ALCHEMY_RARE_DIREBEAR",
+  "name": "Прочные лапы духа медведя",
+  "tier": 3,
+  "is_artifact": true,
+  "default_price": 21000
+ },
+ {
+  "item_id": "T5_ALCHEMY_RARE_DIREBEAR",
+  "name": "Отличные лапы духа медведя",
+  "tier": 5,
+  "is_artifact": true,
+  "default_price": 43000
+ },
+ {
+  "item_id": "T7_ALCHEMY_RARE_DIREBEAR",
+  "name": "Превосходные лапы духа медведя",
+  "tier": 7,
+  "is_artifact": true,
+  "default_price": 125000
+ },
+ {
+  "item_id": "T3_ALCHEMY_RARE_PANTHER",
+  "name": "Прочные теневые когти",
+  "tier": 3,
+  "is_artifact": true,
+  "default_price": 58000
+ },
+ {
+  "item_id": "T5_ALCHEMY_RARE_PANTHER",
+  "name": "Отличные теневые когти",
+  "tier": 5,
+  "is_artifact": true,
+  "default_price": 89000
+ },
+ {
+  "item_id": "T7_ALCHEMY_RARE_PANTHER",
+  "name": "Превосходные теневые когти",
+  "tier": 7,
+  "is_artifact": true,
+  "default_price": 162000
+ },
+ {
+  "item_id": "T3_ALCHEMY_RARE_ENT",
+  "name": "Прочные корни хьерна",
+  "tier": 3,
+  "is_artifact": true,
+  "default_price": 22375
+ },
+ {
+  "item_id": "T5_ALCHEMY_RARE_ENT",
+  "name": "Отличные корни хьерна",
+  "tier": 5,
+  "is_artifact": true,
+  "default_price": 43263
+ },
+ {
+  "item_id": "T7_ALCHEMY_RARE_ENT",
+  "name": "Превосходные корни хьерна",
+  "tier": 7,
+  "is_artifact": true,
+  "default_price": 150000
+ },
+ {
+  "item_id": "T3_ALCHEMY_RARE_WEREWOLF",
+  "name": "Прочные клыки вервольфа",
+  "tier": 3,
+  "is_artifact": true,
+  "default_price": 26647
+ },
+ {
+  "item_id": "T5_ALCHEMY_RARE_WEREWOLF",
+  "name": "Отличные клыки вервольфа",
+  "tier": 5,
+  "is_artifact": true,
+  "default_price": 29855
+ },
+ {
+  "item_id": "T7_ALCHEMY_RARE_WEREWOLF",
+  "name": "Превосходные клыки вервольфа",
+  "tier": 7,
+  "is_artifact": true,
+  "default_price": 74778
+ },
+ {
+  "item_id": "T3_ALCHEMY_RARE_IMP",
+  "name": "Прочный рог чертёнка",
+  "tier": 3,
+  "is_artifact": true,
+  "default_price": 22808
+ },
+ {
+  "item_id": "T5_ALCHEMY_RARE_IMP",
+  "name": "Отличный рог чертёнка",
+  "tier": 5,
+  "is_artifact": true,
+  "default_price": 29924
+ },
+ {
+  "item_id": "T7_ALCHEMY_RARE_IMP",
+  "name": "Превосходный рог чертёнка",
+  "tier": 7,
+  "is_artifact": true,
+  "default_price": 88848
+ },
+ {
+  "item_id": "T3_ALCHEMY_RARE_EAGLE",
+  "name": "Прочное перо рассвета",
+  "tier": 3,
+  "is_artifact": true,
+  "default_price": 23496
+ },
+ {
+  "item_id": "T5_ALCHEMY_RARE_EAGLE",
+  "name": "Отличное перо рассвета",
+  "tier": 5,
+  "is_artifact": true,
+  "default_price": 28910
+ },
+ {
+  "item_id": "T7_ALCHEMY_RARE_EAGLE",
+  "name": "Превосходное перо рассвета",
+  "tier": 7,
+  "is_artifact": true,
+  "default_price": 71994
+ },
+ {
+  "item_id": "T3_ALCHEMY_RARE_ELEMENTAL",
+  "name": "Прочная зубчатая руна",
+  "tier": 3,
+  "is_artifact": true,
+  "default_price": 17609
+ },
+ {
+  "item_id": "T5_ALCHEMY_RARE_ELEMENTAL",
+  "name": "Отличная зубчатая руна",
+  "tier": 5,
+  "is_artifact": true,
+  "default_price": 28877
+ },
+ {
+  "item_id": "T7_ALCHEMY_RARE_ELEMENTAL",
+  "name": "Превосходная зубчатая руна",
+  "tier": 7,
+  "is_artifact": true,
+  "default_price": 69993
+ },
+ {
+  "item_id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+  "name": "Базовый магический экстракт",
+  "tier": 1,
+  "is_artifact": false,
+  "default_price": 3442
+ },
+ {
+  "item_id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+  "name": "Очищенный магический экстракт",
+  "tier": 1,
+  "is_artifact": false,
+  "default_price": 11491
+ },
+ {
+  "item_id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+  "name": "Чистый магический экстракт",
+  "tier": 1,
+  "is_artifact": false,
+  "default_price": 30993
+ }
+]

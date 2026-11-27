@@ -1,0 +1,44 @@
+[
+ {
+  "seed_id": "T2_FARM_AGARIC_SEED",
+  "name": "Споры темногриба",
+  "tier": 2,
+  "price": 3468
+ },
+ {
+  "seed_id": "T3_FARM_COMFREY_SEED",
+  "name": "Семена ярколиста",
+  "tier": 3,
+  "price": 5780
+ },
+ {
+  "seed_id": "T4_FARM_BURDOCK_SEED",
+  "name": "Семена зубчатого лопуха",
+  "tier": 4,
+  "price": 8670
+ },
+ {
+  "seed_id": "T5_FARM_TEASEL_SEED",
+  "name": "Семена драконьей ворсянки",
+  "tier": 5,
+  "price": 11560
+ },
+ {
+  "seed_id": "T6_FARM_FOXGLOVE_SEED",
+  "name": "Семена туманной наперстянки",
+  "tier": 6,
+  "price": 17340
+ },
+ {
+  "seed_id": "T7_FARM_MULLEIN_SEED",
+  "name": "Семена царского огнецвета",
+  "tier": 7,
+  "price": 26010
+ },
+ {
+  "seed_id": "T8_FARM_YARROW_SEED",
+  "name": "Семена упырьего тысячелистника",
+  "tier": 8,
+  "price": 34680
+ }
+]

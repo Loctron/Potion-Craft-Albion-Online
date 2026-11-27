@@ -1,0 +1,50 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+# Файлы сборки
+*.apk
+*.aar
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+release/
+build/
+app/build/
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Локальные настройки (пути к SDK на вашем ПК)
+local.properties
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Ключи подписи (никогда не загружайте их на GitHub)
+*.jks
+*.keystore
+
+# Логи и временные файлы
+*.log
+*.hprof
+.DS_Store
+Thumbs.db

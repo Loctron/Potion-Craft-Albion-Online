@@ -1,0 +1,964 @@
+[
+ {
+  "potion_id": "T3_POTION_REVIVE",
+  "name": "Малое зелье гиганта",
+  "tier": 3,
+  "type": "regular",
+  "size": "small",
+  "output_qty": 5,
+  "enchant_extract_qty": 5,
+  "ingredients": [
+   {
+    "item_id": "T3_COMFREY",
+    "qty": 8
+   }
+  ]
+ },
+ {
+  "potion_id": "T3_POTION_SLOWFIELD",
+  "name": "Малая вязкая настойка",
+  "tier": 3,
+  "type": "regular",
+  "size": "small",
+  "output_qty": 5,
+  "enchant_extract_qty": 5,
+  "ingredients": [
+   {
+    "item_id": "T3_COMFREY",
+    "qty": 8
+   }
+  ]
+ },
+ {
+  "potion_id": "T3_POTION_STONESKIN",
+  "name": "Малый эликсир защиты",
+  "tier": 3,
+  "type": "regular",
+  "size": "small",
+  "output_qty": 5,
+  "enchant_extract_qty": 5,
+  "ingredients": [
+   {
+    "item_id": "T3_COMFREY",
+    "qty": 8
+   }
+  ]
+ },
+ {
+  "potion_id": "T3_POTION_ACID",
+  "name": "Малое кислотное зелье",
+  "tier": 3,
+  "type": "artifact",
+  "size": "small",
+  "output_qty": 10,
+  "enchant_extract_qty": 10,
+  "ingredients": [
+   {
+    "item_id": "T3_COMFREY",
+    "qty": 16
+   },
+   {
+    "item_id": "T3_ALCHEMY_RARE_DIREBEAR",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "potion_id": "T3_POTION_MOB_RESET",
+  "name": "Малое успокаивающее зелье",
+  "tier": 3,
+  "type": "artifact",
+  "size": "small",
+  "output_qty": 10,
+  "enchant_extract_qty": 10,
+  "ingredients": [
+   {
+    "item_id": "T3_COMFREY",
+    "qty": 16
+   },
+   {
+    "item_id": "T3_ALCHEMY_RARE_PANTHER",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "potion_id": "T3_POTION_CLEANSE2",
+  "name": "Малое очищающее зелье",
+  "tier": 3,
+  "type": "artifact",
+  "size": "small",
+  "output_qty": 10,
+  "enchant_extract_qty": 10,
+  "ingredients": [
+   {
+    "item_id": "T3_COMFREY",
+    "qty": 16
+   },
+   {
+    "item_id": "T3_ALCHEMY_RARE_ENT",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "potion_id": "T4_POTION_BERSERK",
+  "name": "Малое зелье берсерка",
+  "tier": 4,
+  "type": "artifact",
+  "size": "small",
+  "output_qty": 10,
+  "enchant_extract_qty": 10,
+  "ingredients": [
+   {
+    "item_id": "T4_BURDOCK",
+    "qty": 16
+   },
+   {
+    "item_id": "T3_ALCHEMY_RARE_WEREWOLF",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "potion_id": "T4_POTION_COOLDOWN",
+  "name": "Малый эликсир яда",
+  "tier": 4,
+  "type": "regular",
+  "size": "small",
+  "output_qty": 5,
+  "enchant_extract_qty": 5,
+  "ingredients": [
+   {
+    "item_id": "T4_BURDOCK",
+    "qty": 8
+   },
+   {
+    "item_id": "T3_COMFREY",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "potion_id": "T4_POTION_ENERGY",
+  "name": "Эликсир энергии",
+  "tier": 4,
+  "type": "regular",
+  "size": "regular",
+  "output_qty": 5,
+  "enchant_extract_qty": 15,
+  "ingredients": [
+   {
+    "item_id": "T4_BURDOCK",
+    "qty": 24
+   },
+   {
+    "item_id": "T4_MILK",
+    "qty": 6
+   }
+  ]
+ },
+ {
+  "potion_id": "T4_POTION_HEAL",
+  "name": "Эликсир здоровья",
+  "tier": 4,
+  "type": "regular",
+  "size": "regular",
+  "output_qty": 5,
+  "enchant_extract_qty": 15,
+  "ingredients": [
+   {
+    "item_id": "T4_BURDOCK",
+    "qty": 24
+   },
+   {
+    "item_id": "T3_EGG",
+    "qty": 6
+   }
+  ]
+ },
+ {
+  "potion_id": "T4_POTION_LAVA",
+  "name": "Малое зелье адского пламени",
+  "tier": 4,
+  "type": "artifact",
+  "size": "small",
+  "output_qty": 10,
+  "enchant_extract_qty": 10,
+  "ingredients": [
+   {
+    "item_id": "T3_ALCHEMY_RARE_IMP",
+    "qty": 1
+   },
+   {
+    "item_id": "T4_MILK",
+    "qty": 16
+   }
+  ]
+ },
+ {
+  "potion_id": "T4_POTION_TORNADO",
+  "name": "Малая буря в стакане",
+  "tier": 4,
+  "type": "artifact",
+  "size": "small",
+  "output_qty": 10,
+  "enchant_extract_qty": 10,
+  "ingredients": [
+   {
+    "item_id": "T4_BURDOCK",
+    "qty": 16
+   },
+   {
+    "item_id": "T3_ALCHEMY_RARE_EAGLE",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "potion_id": "T4_POTION_GATHER",
+  "name": "Малое зелье собирателя",
+  "tier": 4,
+  "type": "artifact",
+  "size": "small",
+  "output_qty": 10,
+  "enchant_extract_qty": 10,
+  "ingredients": [
+   {
+    "item_id": "T3_ALCHEMY_RARE_ELEMENTAL",
+    "qty": 1
+   },
+   {
+    "item_id": "T4_BUTTER",
+    "qty": 16
+   }
+  ]
+ },
+ {
+  "potion_id": "T5_POTION_REVIVE",
+  "name": "Зелье гиганта",
+  "tier": 5,
+  "type": "regular",
+  "size": "regular",
+  "output_qty": 5,
+  "enchant_extract_qty": 15,
+  "ingredients": [
+   {
+    "item_id": "T5_TEASEL",
+    "qty": 24
+   },
+   {
+    "item_id": "T4_BURDOCK",
+    "qty": 12
+   },
+   {
+    "item_id": "T5_EGG",
+    "qty": 6
+   }
+  ]
+ },
+ {
+  "potion_id": "T5_POTION_STONESKIN",
+  "name": "Эликсир защиты",
+  "tier": 5,
+  "type": "regular",
+  "size": "regular",
+  "output_qty": 5,
+  "enchant_extract_qty": 15,
+  "ingredients": [
+   {
+    "item_id": "T5_TEASEL",
+    "qty": 24
+   },
+   {
+    "item_id": "T4_BURDOCK",
+    "qty": 12
+   },
+   {
+    "item_id": "T4_MILK",
+    "qty": 6
+   }
+  ]
+ },
+ {
+  "potion_id": "T5_POTION_SLOWFIELD",
+  "name": "Вязкая настойка",
+  "tier": 5,
+  "type": "regular",
+  "size": "regular",
+  "output_qty": 5,
+  "enchant_extract_qty": 15,
+  "ingredients": [
+   {
+    "item_id": "T5_TEASEL",
+    "qty": 24
+   },
+   {
+    "item_id": "T4_BURDOCK",
+    "qty": 12
+   },
+   {
+    "item_id": "T5_EGG",
+    "qty": 6
+   }
+  ]
+ },
+ {
+  "potion_id": "T5_POTION_MOB_RESET",
+  "name": "Успокаивающее зелье",
+  "tier": 5,
+  "type": "artifact",
+  "size": "regular",
+  "output_qty": 10,
+  "enchant_extract_qty": 30,
+  "ingredients": [
+   {
+    "item_id": "T5_TEASEL",
+    "qty": 48
+   },
+   {
+    "item_id": "T4_BURDOCK",
+    "qty": 24
+   },
+   {
+    "item_id": "T5_ALCHEMY_RARE_PANTHER",
+    "qty": 1
+   },
+   {
+    "item_id": "T2_AGARIC",
+    "qty": 12
+   }
+  ]
+ },
+ {
+  "potion_id": "T5_POTION_CLEANSE2",
+  "name": "Очищающее зелье",
+  "tier": 5,
+  "type": "artifact",
+  "size": "regular",
+  "output_qty": 10,
+  "enchant_extract_qty": 30,
+  "ingredients": [
+   {
+    "item_id": "T5_TEASEL",
+    "qty": 48
+   },
+   {
+    "item_id": "T4_BURDOCK",
+    "qty": 24
+   },
+   {
+    "item_id": "T5_ALCHEMY_RARE_ENT",
+    "qty": 1
+   },
+   {
+    "item_id": "T4_BUTTER",
+    "qty": 12
+   }
+  ]
+ },
+ {
+  "potion_id": "T5_POTION_ACID",
+  "name": "Кислотное зелье",
+  "tier": 5,
+  "type": "artifact",
+  "size": "regular",
+  "output_qty": 10,
+  "enchant_extract_qty": 30,
+  "ingredients": [
+   {
+    "item_id": "T4_BURDOCK",
+    "qty": 24
+   },
+   {
+    "item_id": "T4_MILK",
+    "qty": 12
+   },
+   {
+    "item_id": "T5_TEASEL",
+    "qty": 48
+   },
+   {
+    "item_id": "T5_ALCHEMY_RARE_DIREBEAR",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "potion_id": "T6_POTION_HEAL",
+  "name": "Большой эликсир здоровья",
+  "tier": 6,
+  "type": "regular",
+  "size": "large",
+  "output_qty": 5,
+  "enchant_extract_qty": 45,
+  "ingredients": [
+   {
+    "item_id": "T6_FOXGLOVE",
+    "qty": 72
+   },
+   {
+    "item_id": "T5_EGG",
+    "qty": 18
+   },
+   {
+    "item_id": "T6_ALCOHOL",
+    "qty": 18
+   }
+  ]
+ },
+ {
+  "potion_id": "T6_POTION_ENERGY",
+  "name": "Большой эликсир энергии",
+  "tier": 6,
+  "type": "regular",
+  "size": "large",
+  "output_qty": 5,
+  "enchant_extract_qty": 45,
+  "ingredients": [
+   {
+    "item_id": "T6_FOXGLOVE",
+    "qty": 72
+   },
+   {
+    "item_id": "T6_MILK",
+    "qty": 18
+   },
+   {
+    "item_id": "T6_ALCOHOL",
+    "qty": 18
+   }
+  ]
+ },
+ {
+  "potion_id": "T6_POTION_COOLDOWN",
+  "name": "Эликсир яда",
+  "tier": 6,
+  "type": "regular",
+  "size": "regular",
+  "output_qty": 5,
+  "enchant_extract_qty": 15,
+  "ingredients": [
+   {
+    "item_id": "T6_FOXGLOVE",
+    "qty": 24
+   },
+   {
+    "item_id": "T5_TEASEL",
+    "qty": 12
+   },
+   {
+    "item_id": "T3_COMFREY",
+    "qty": 12
+   },
+   {
+    "item_id": "T6_MILK",
+    "qty": 6
+   }
+  ]
+ },
+ {
+  "potion_id": "T6_POTION_BERSERK",
+  "name": "Зелье берсерка",
+  "tier": 6,
+  "type": "artifact",
+  "size": "regular",
+  "output_qty": 10,
+  "enchant_extract_qty": 30,
+  "ingredients": [
+   {
+    "item_id": "T6_FOXGLOVE",
+    "qty": 48
+   },
+   {
+    "item_id": "T5_ALCHEMY_RARE_WEREWOLF",
+    "qty": 1
+   },
+   {
+    "item_id": "T2_AGARIC",
+    "qty": 24
+   },
+   {
+    "item_id": "T6_ALCOHOL",
+    "qty": 12
+   }
+  ]
+ },
+ {
+  "potion_id": "T6_POTION_LAVA",
+  "name": "Зелье адского пламени",
+  "tier": 6,
+  "type": "artifact",
+  "size": "regular",
+  "output_qty": 10,
+  "enchant_extract_qty": 30,
+  "ingredients": [
+   {
+    "item_id": "T5_ALCHEMY_RARE_IMP",
+    "qty": 1
+   },
+   {
+    "item_id": "T6_MILK",
+    "qty": 6
+   },
+   {
+    "item_id": "T6_FOXGLOVE",
+    "qty": 24
+   },
+   {
+    "item_id": "T3_EGG",
+    "qty": 12
+   }
+  ]
+ },
+ {
+  "potion_id": "T6_POTION_GATHER",
+  "name": "Зелье собирателя",
+  "tier": 6,
+  "type": "artifact",
+  "size": "regular",
+  "output_qty": 10,
+  "enchant_extract_qty": 30,
+  "ingredients": [
+   {
+    "item_id": "T5_ALCHEMY_RARE_ELEMENTAL",
+    "qty": 1
+   },
+   {
+    "item_id": "T6_FOXGLOVE",
+    "qty": 24
+   },
+   {
+    "item_id": "T5_TEASEL",
+    "qty": 12
+   },
+   {
+    "item_id": "T6_BUTTER",
+    "qty": 48
+   }
+  ]
+ },
+ {
+  "potion_id": "T6_POTION_TORNADO",
+  "name": "Буря в стакане",
+  "tier": 6,
+  "type": "artifact",
+  "size": "regular",
+  "output_qty": 10,
+  "enchant_extract_qty": 30,
+  "ingredients": [
+   {
+    "item_id": "T5_ALCHEMY_RARE_EAGLE",
+    "qty": 1
+   },
+   {
+    "item_id": "T6_FOXGLOVE",
+    "qty": 48
+   },
+   {
+    "item_id": "T5_TEASEL",
+    "qty": 24
+   },
+   {
+    "item_id": "T3_EGG",
+    "qty": 12
+   }
+  ]
+ },
+ {
+  "potion_id": "T7_POTION_REVIVE",
+  "name": "Большое зелье гиганта",
+  "tier": 7,
+  "type": "regular",
+  "size": "large",
+  "output_qty": 5,
+  "enchant_extract_qty": 45,
+  "ingredients": [
+   {
+    "item_id": "T7_MULLEIN",
+    "qty": 72
+   },
+   {
+    "item_id": "T6_FOXGLOVE",
+    "qty": 36
+   },
+   {
+    "item_id": "T5_EGG",
+    "qty": 18
+   },
+   {
+    "item_id": "T7_ALCOHOL",
+    "qty": 18
+   }
+  ]
+ },
+ {
+  "potion_id": "T7_POTION_STONESKIN",
+  "name": "Большой эликсир защиты",
+  "tier": 7,
+  "type": "regular",
+  "size": "large",
+  "output_qty": 5,
+  "enchant_extract_qty": 45,
+  "ingredients": [
+   {
+    "item_id": "T7_MULLEIN",
+    "qty": 72
+   },
+   {
+    "item_id": "T6_FOXGLOVE",
+    "qty": 36
+   },
+   {
+    "item_id": "T4_BURDOCK",
+    "qty": 36
+   },
+   {
+    "item_id": "T7_ALCOHOL",
+    "qty": 18
+   },
+   {
+    "item_id": "T6_MILK",
+    "qty": 18
+   }
+  ]
+ },
+ {
+  "potion_id": "T7_POTION_SLOWFIELD",
+  "name": "Большая вязкая настойка",
+  "tier": 7,
+  "type": "regular",
+  "size": "large",
+  "output_qty": 5,
+  "enchant_extract_qty": 45,
+  "ingredients": [
+   {
+    "item_id": "T7_MULLEIN",
+    "qty": 72
+   },
+   {
+    "item_id": "T6_FOXGLOVE",
+    "qty": 36
+   },
+   {
+    "item_id": "T4_BURDOCK",
+    "qty": 36
+   },
+   {
+    "item_id": "T7_ALCOHOL",
+    "qty": 18
+   },
+   {
+    "item_id": "T5_EGG",
+    "qty": 18
+   }
+  ]
+ },
+ {
+  "potion_id": "T7_POTION_MOB_RESET",
+  "name": "Большое успокаивающее зелье",
+  "tier": 7,
+  "type": "artifact",
+  "size": "large",
+  "output_qty": 10,
+  "enchant_extract_qty": 90,
+  "ingredients": [
+   {
+    "item_id": "T7_ALCHEMY_RARE_PANTHER",
+    "qty": 1
+   },
+   {
+    "item_id": "T7_MULLEIN",
+    "qty": 144
+   },
+   {
+    "item_id": "T6_FOXGLOVE",
+    "qty": 72
+   },
+   {
+    "item_id": "T7_ALCOHOL",
+    "qty": 36
+   },
+   {
+    "item_id": "T3_COMFREY",
+    "qty": 72
+   },
+   {
+    "item_id": "T2_AGARIC",
+    "qty": 36
+   }
+  ]
+ },
+ {
+  "potion_id": "T7_POTION_CLEANSE2",
+  "name": "Большое очищающее зелье",
+  "tier": 7,
+  "type": "artifact",
+  "size": "large",
+  "output_qty": 10,
+  "enchant_extract_qty": 90,
+  "ingredients": [
+   {
+    "item_id": "T7_ALCHEMY_RARE_ENT",
+    "qty": 1
+   },
+   {
+    "item_id": "T7_MULLEIN",
+    "qty": 144
+   },
+   {
+    "item_id": "T6_FOXGLOVE",
+    "qty": 72
+   },
+   {
+    "item_id": "T7_ALCOHOL",
+    "qty": 36
+   },
+   {
+    "item_id": "T3_COMFREY",
+    "qty": 72
+   },
+   {
+    "item_id": "T6_BUTTER",
+    "qty": 36
+   }
+  ]
+ },
+ {
+  "potion_id": "T7_POTION_ACID",
+  "name": "Большое кислотное зелье",
+  "tier": 7,
+  "type": "artifact",
+  "size": "large",
+  "output_qty": 10,
+  "enchant_extract_qty": 90,
+  "ingredients": [
+   {
+    "item_id": "T7_ALCHEMY_RARE_DIREBEAR",
+    "qty": 1
+   },
+   {
+    "item_id": "T7_MULLEIN",
+    "qty": 144
+   },
+   {
+    "item_id": "T6_FOXGLOVE",
+    "qty": 72
+   },
+   {
+    "item_id": "T7_ALCOHOL",
+    "qty": 36
+   },
+   {
+    "item_id": "T6_ALCOHOL",
+    "qty": 72
+   },
+   {
+    "item_id": "T6_MILK",
+    "qty": 36
+   }
+  ]
+ },
+ {
+  "potion_id": "T8_POTION_COOLDOWN",
+  "name": "Большой эликсир яда",
+  "tier": 8,
+  "type": "regular",
+  "size": "large",
+  "output_qty": 5,
+  "enchant_extract_qty": 45,
+  "ingredients": [
+   {
+    "item_id": "T8_YARROW",
+    "qty": 72
+   },
+   {
+    "item_id": "T7_MULLEIN",
+    "qty": 36
+   },
+   {
+    "item_id": "T5_TEASEL",
+    "qty": 36
+   },
+   {
+    "item_id": "T8_MILK",
+    "qty": 18
+   },
+   {
+    "item_id": "T8_ALCOHOL",
+    "qty": 18
+   }
+  ]
+ },
+ {
+  "potion_id": "T8_POTION_CLEANSE",
+  "name": "Эликсир невидимости",
+  "tier": 8,
+  "type": "regular",
+  "size": "large",
+  "output_qty": 5,
+  "enchant_extract_qty": 45,
+  "ingredients": [
+   {
+    "item_id": "T8_YARROW",
+    "qty": 72
+   },
+   {
+    "item_id": "T7_MULLEIN",
+    "qty": 36
+   },
+   {
+    "item_id": "T5_TEASEL",
+    "qty": 36
+   },
+   {
+    "item_id": "T8_MILK",
+    "qty": 18
+   },
+   {
+    "item_id": "T8_ALCOHOL",
+    "qty": 18
+   }
+  ]
+ },
+ {
+  "potion_id": "T8_POTION_BERSERK",
+  "name": "Большое зелье берсерка",
+  "tier": 8,
+  "type": "artifact",
+  "size": "large",
+  "output_qty": 10,
+  "enchant_extract_qty": 90,
+  "ingredients": [
+   {
+    "item_id": "T7_ALCHEMY_RARE_WEREWOLF",
+    "qty": 1
+   },
+   {
+    "item_id": "T8_YARROW",
+    "qty": 144
+   },
+   {
+    "item_id": "T3_COMFREY",
+    "qty": 72
+   },
+   {
+    "item_id": "T7_ALCOHOL",
+    "qty": 36
+   },
+   {
+    "item_id": "T8_ALCOHOL",
+    "qty": 36
+   },
+   {
+    "item_id": "T6_ALCOHOL",
+    "qty": 72
+   }
+  ]
+ },
+ {
+  "potion_id": "T8_POTION_LAVA",
+  "name": "Большое зелье адского пламени",
+  "tier": 8,
+  "type": "artifact",
+  "size": "large",
+  "output_qty": 10,
+  "enchant_extract_qty": 90,
+  "ingredients": [
+   {
+    "item_id": "T7_ALCHEMY_RARE_IMP",
+    "qty": 1
+   },
+   {
+    "item_id": "T8_MILK",
+    "qty": 144
+   },
+   {
+    "item_id": "T8_YARROW",
+    "qty": 72
+   },
+   {
+    "item_id": "T7_MULLEIN",
+    "qty": 72
+   },
+   {
+    "item_id": "T5_EGG",
+    "qty": 36
+   },
+   {
+    "item_id": "T8_ALCOHOL",
+    "qty": 36
+   }
+  ]
+ },
+ {
+  "potion_id": "T8_POTION_GATHER",
+  "name": "Большое зелье собирателя",
+  "tier": 8,
+  "type": "artifact",
+  "size": "large",
+  "output_qty": 10,
+  "enchant_extract_qty": 90,
+  "ingredients": [
+   {
+    "item_id": "T7_ALCHEMY_RARE_ELEMENTAL",
+    "qty": 1
+   },
+   {
+    "item_id": "T8_BUTTER",
+    "qty": 144
+   },
+   {
+    "item_id": "T8_YARROW",
+    "qty": 72
+   },
+   {
+    "item_id": "T6_FOXGLOVE",
+    "qty": 72
+   },
+   {
+    "item_id": "T7_MULLEIN",
+    "qty": 72
+   },
+   {
+    "item_id": "T8_ALCOHOL",
+    "qty": 36
+   }
+  ]
+ },
+ {
+  "potion_id": "T8_POTION_TORNADO",
+  "name": "Большая буря в стакане",
+  "tier": 8,
+  "type": "artifact",
+  "size": "large",
+  "output_qty": 10,
+  "enchant_extract_qty": 90,
+  "ingredients": [
+   {
+    "item_id": "T7_ALCHEMY_RARE_EAGLE",
+    "qty": 1
+   },
+   {
+    "item_id": "T8_YARROW",
+    "qty": 144
+   },
+   {
+    "item_id": "T7_MULLEIN",
+    "qty": 72
+   },
+   {
+    "item_id": "T7_ALCOHOL",
+    "qty": 72
+   },
+   {
+    "item_id": "T8_ALCOHOL",
+    "qty": 36
+   },
+   {
+    "item_id": "T5_EGG",
+    "qty": 36
+   }
+  ]
+ }
+]
