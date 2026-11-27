@@ -85,7 +85,7 @@ com.example.potioncalc
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone [https://github.com/](https://github.com/)<ваш-логин>/<имя-репозитория>.git
+   git clone [https://github.com/](https://github.com/Loctron/Potion-Craft-Albion-Online.git)
    ```
 2. Откройте проект в **Android Studio**.
 3. Дождитесь синхронизации Gradle и запустите конфигурацию `app` на эмуляторе или физическом устройстве (Android 8.0+).
