@@ -98,3 +98,9 @@ com.example.potioncalc
 ## Скачать
 
 Последнюю версию приложения (`.apk`) можно скачать на странице [Releases](https://github.com/Loctron/Potion-Craft-Albion-Online/releases/latest).
+
+## Скриншоты
+
+| Калькулятор | Выгода | Ингредиенты |
+| :---: | :---: | :---: |
+| ![Калькулятор](docs/screenshots/calculator.png) | ![Выгода](docs/screenshots/ranking.png) | ![Ингредиенты](docs/screenshots/ingredients.png) |
