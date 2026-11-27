@@ -95,3 +95,6 @@ com.example.potioncalc
 ```bash
 ./gradlew assembleDebug
 ```
+## Скачать
+
+Последнюю версию приложения (`.apk`) можно скачать на странице [Releases](https://github.com/Loctron/Potion-Craft-Albion-Online/releases/latest).
